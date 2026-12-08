@@ -1,3 +1,36 @@
-h1{
-    color:rgb(93, 78, 210);
+/* h1{
+    color:red;
+} */
+
+#card{
+border-style: solid;
+border-width: 2px;
+border-radius: 3%;
+width: 500px;
+border-color: black;
+overflow: hidden;
+text-align: center;
+margin: auto;
+margin-top: 200px;
 }
+
+
+#card img{
+
+}
+
+
+
+#card button{
+    width: 70%;
+    padding: 15px;
+    border-radius: 25px;
+    margin-bottom: 15px;
+}
+
+
+#card button:hover{
+    background-color: bisque;   
+    cursor: pointer;
+}
+
